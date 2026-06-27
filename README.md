@@ -5,10 +5,9 @@ web app that turns a raw CSV of A/B test data into a recommendation backed by a
 fixed-horizon test, an *always-valid* sequential test (mSPRT), and a power
 analysis — plus a pre-experiment sample-size planner.
 
-🔗 **Live demo:** https://ab-framework.streamlit.app
-📊 Try it instantly: [`?example=winner`](https://ab-framework.streamlit.app/?example=winner)
-· [`?example=null`](https://ab-framework.streamlit.app/?example=null)
-· [`?example=borderline`](https://ab-framework.streamlit.app/?example=borderline)
+🔗 **Live demo:** https://ab-framework.streamlit.app — opens on a populated
+decision dashboard (no upload needed); switch between a clear winner, a null, and a
+borderline result, or drop in your own CSV.
 
 ![App screenshot](docs/screenshot.png)
 
